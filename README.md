@@ -1,5 +1,3 @@
-# Email Investigations:
+#MyDFIR Security Investigations
 
-- Description:
-
-Beginner email security investigations completed through MyDFIR training, focusing on email headers, suspicious indicators, and investigation findings.
+Hands-on security investigation exercises completed through MyDFIR training.

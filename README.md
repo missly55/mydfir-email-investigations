@@ -18,7 +18,7 @@ Report Template:
 - **Sending Mail Server:** `mail-dy1-f176.google.com`
 
 
-## Investigation Summary (What happened)
+**Investigation Summary (What happened)** 
 
 On Mon, 25 May 2026, an email was received it contains an offer about advertising a product in one of the recipients videos. The sender claims to be representing Shure Media and identifies themselves as Andrew.
 

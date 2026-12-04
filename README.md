@@ -7,7 +7,7 @@ Email # 13:
 Report Template
 
 ## Findings (What did you find)
-Subject: Collab for Your YT Channel dpuxb437
+Subject: Collab for Your YT Channel dpuxb437 
 From Address: `a01072207072[@]gmail[.]com`
 Sender’s Name: Shure Media
 Date: Mon, 25 May 2026 20:23:46 UTC

@@ -35,7 +35,7 @@ On Mon, 25 May 2026, an email was received it contains an offer about advertisin
 
     * How - The sender contacted the recipient through email and requested a reply if interested. 
 
-## Recommendations: (What steps should be taken to reduce risk or stop the activity?)
+# Recommendations: (What steps should be taken to reduce risk or stop the activity?)
 
 - Verify whether the person and company they claim to represent are legitimate before responding. You can do this by searching the company “Shure Media” locate their official website. 
 

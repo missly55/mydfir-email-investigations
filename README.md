@@ -10,7 +10,7 @@ Report Template
 **Subject:** Collab for Your YT Channel dpuxb437
 **From Address:** `a01072207072[@]gmail[.]com`
 **Sender's Name:** Shure Media
-**Date:** Mon, 25 May 2026 20:23:46 UTC
+- **Date:** Mon, 25 May 2026 20:23:46 UTC
 - **Recipient:** `inquiry[@]mydfir[.]com`
 - **Return-Path:** `a01072207072[@]gmail[.]com`
 - **Sending Mail Server IP:** `74.125.82.176`

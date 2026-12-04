@@ -43,4 +43,5 @@ On Mon, 25 May 2026, an email was received it contains an offer about advertisin
 
 
 **Investigation Assessment:** 
+
 Based on the available evidence, I could not establish whether the Collaboration email was legitimate or malicious.

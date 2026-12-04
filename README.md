@@ -7,15 +7,15 @@ Email # 13:
 Report Template
 
 ## Findings (What did you find)
-      Subject: Collab for Your YT Channel dpuxb437
-      From Address: `a01072207072[@]gmail[.]com`
-      Sender’s Name: Shure Media
-      Date: Mon, 25 May 2026 20:23:46 UTC
-      Recipient: `inquiry[@]mydfir[.]com`
+Subject: Collab for Your YT Channel dpuxb437
+From Address: `a01072207072[@]gmail[.]com`
+Sender’s Name: Shure Media
+Date: Mon, 25 May 2026 20:23:46 UTC
+Recipient: `inquiry[@]mydfir[.]com`
       
-      Return-Path: `a01072207072[@]gmail[.]com`
-      Sending mail server IP: `74.125.82.176`
-      Sending mail server: `mail-dy1-f176.google.com`
+Return-Path: `a01072207072[@]gmail[.]com`
+Sending mail server IP: `74.125.82.176`
+Sending mail server: `mail-dy1-f176.google.com`
 
 
 ## Investigation Summary (What happened)

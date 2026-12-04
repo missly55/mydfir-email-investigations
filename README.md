@@ -35,12 +35,12 @@ On Mon, 25 May 2026, an email was received it contains an offer about advertisin
 
     * How - The sender contacted the recipient through email and requested a reply if interested. 
 
-## Recommendations: (What steps should be taken to reduce risk or stop the activity?)
+# Recommendations: (What steps should be taken to reduce risk or stop the activity?)
 
 - Verify whether the person and company they claim to represent are legitimate before responding. You can do this by searching the company “Shure Media” locate their official website. 
 
 - Contact someone through the official website to verify Andrew's identity and whether he works for Shure Media. If the company confirms that he is not associated with them, consider blocking the sender's email address.
 
 
-Investigation Assessment:
+# Investigation Assessment:
 Based on the available evidence, I could not establish whether the Collaboration email was legitimate or malicious.

@@ -6,7 +6,7 @@ Email # 13:
 
 Report Template:
 
-## Findings (What did you find)
+**Findings (What did you find)** 
 
 - **Subject:** Collab for Your YT Channel dpuxb437
 - **From Address:** `a01072207072[@]gmail[.]com`

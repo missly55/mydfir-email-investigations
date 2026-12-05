@@ -2,7 +2,7 @@
 
 Hands-on security investigation exercises completed through MyDFIR training.
 
-Email # 13:
+Email # 13: Email Security Investigation – YouTube Collaboration Email
 
 Report Template:
 

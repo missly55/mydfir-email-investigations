@@ -28,7 +28,7 @@ On Mon, 25 May 2026, an email was received it contains an offer about advertisin
 
 **Who, What, When, Where, Why, How (Answer as much as possible)**
 
-    * Who - The message was sent from `a01072207072[@]gmail[.]com` and mentions the name Shure Media as who they are representing. The recipients email address is `inquiry[@]mydfir[.]com`.
+   Who - The message was sent from `a01072207072[@]gmail[.]com` and mentions the name Shure Media as who they are representing. The recipients email address is `inquiry[@]mydfir[.]com`.
 
     * What - The sender wants to discuss a collaboration opportunity on Youtube.
 

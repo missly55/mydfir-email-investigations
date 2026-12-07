@@ -34,9 +34,9 @@ On Mon, 25 May 2026, an email was received it contains an offer about advertisin
 
     * When - This email was received on Mon, 25 May 2026 at  20:23:46 UTC.
 
-    * Where - The email was sent to the inquiry[@]mydfir[.]com mailbox and received by the mail server srv7[.]swhc[.]ca.
+    * Where - The email was sent to the `inquiry[@]mydfir[.]com` mailbox and received by the mail server `srv7[.]swhc[.]ca.`
 
-    * Why - The sender claimed to have an interest in collaborating with `inquiry[@]mydfir[.]com` in adding their product for advertising within their video presentation.
+    * Why - The sender claimed to have an interest in collaborating with inquiry[@]mydfir[.]com in adding their product for advertising within their video presentation.
 
     * How - The sender contacted the recipient through email and requested a reply if interested. 
 

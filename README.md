@@ -27,6 +27,7 @@ Report Template:
 On Mon, 25 May 2026, an email was received it contains an offer about advertising a product in one of the recipients videos. The sender claims to be representing Shure Media and identifies themselves as Andrew but uses a Gmail address. The Gmail address also contains an unusual combination of letters and numbers, which raises questions about the sender's identity and whether the collaboration request is legitimate.
 
 **Who, What, When, Where, Why, How (Answer as much as possible)**
+
     * Who - The message was sent from `a01072207072[@]gmail[.]com` and mentions the name Shure Media as who they are representing. The recipients email address is `inquiry[@]mydfir[.]com`.
 
     * What - The sender wants to discuss a collaboration opportunity on Youtube.
@@ -73,10 +74,15 @@ The email thanks the recipient for responding and provides information about a C
 **Who, What, When, Where, Why, How (Answer as much as possible)**
 
     * Who - The message was received from `a01072207072[@]gmail[.]com`. The sender claims to be Anna Roberts, representing Shure Media.
+    
     * What - They are interested in a Youtube Collaboration between the recipient and Shure Media.
+    
     * When - The message was received on Tue, 26 May 2026 20:23:39 +0300.
+    
     * Where - The email was sent to the `inquiry[@]mydfir[.]com` mailbox and received by the mail server `srv7[.]swhc[.]ca`.
+    
     * Why - A message was received from Anna Roberts, representing Shure, about a Youtube Collaboration. The email content contained a two URLs for the recipient to visit the Shure website and obtain more information about the collaboration. They offered equipment,  such as a microphone of the recipient's choice and payment in exchange for promoting Shure products.
+    
     * How - The sender contacted the recipient through email.
     
 **Recommendations:(What steps should be taken to reduce risk or stop the activity?)**

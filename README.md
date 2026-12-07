@@ -87,7 +87,9 @@ The email thanks the recipient for responding and provides information about a C
     
 **Recommendations:(What steps should be taken to reduce risk or stop the activity?)**
 - Verify the identity of the sender, Anna Roberts, and whether she is an employee of Shure Media. This can be done by visiting Shure's official website and obtaining its contact information.
+
 - Investigate the two URLs, `hxxps://shor[.]by/shure` and `hxxps://www[.]shure[.]com`, to identify whether they contain any malicious content.
+- Avoid opening the shortened link on your regular computer. If further investigation is needed, examine it in an isolated environment in case it leads to a malicious website
 
 
 

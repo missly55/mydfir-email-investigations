@@ -20,7 +20,7 @@ Report Template:
 
 **Investigation Summary (What happened)** 
 
-On Mon, 25 May 2026, an email was received it contains an offer about advertising a product in one of the recipients videos. The sender claims to be representing Shure Media and identifies themselves as Andrew but uses a Gmail address.  
+On Mon, 25 May 2026, an email was received it contains an offer about advertising a product in one of the recipients videos. The sender claims to be representing Shure Media and identifies themselves as Andrew but uses a Gmail address. The Gmail address also contains an unusual combination of letters and numbers. This raised questions about the sender's identity and whether the collaboration request was legitimate.
 
 * Who, What, When, Where, Why, How (Answer as much as possible)
     * Who - The message was sent from `a01072207072[@]gmail[.]com` and mentions the name Shure Media as who they are representing. The recipients email address is `inquiry[@]mydfir[.]com`.

@@ -14,8 +14,8 @@ Report Template:
 - **Date:** Mon, 25 May 2026 20:23:46 UTC
 - **Recipient:** `inquiry[@]mydfir[.]com`
 - **Return-Path:** `a01072207072[@]gmail[.]com`
-- **Sending Mail Server IP:** `74.125.82.176`
-- **Sending Mail Server:** `mail-dy1-f176.google.com`
+- **Sending Mail Server IP:** `74[.]125[.]82[.]176`
+- **Sending Mail Server:** `mail-dy1-f176[.]google[.]com`
 
 
 **Investigation Summary (What happened)** 

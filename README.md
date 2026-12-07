@@ -36,7 +36,7 @@ On Mon, 25 May 2026, an email was received it contains an offer about advertisin
 
   * Where - The email was sent to the `inquiry[@]mydfir[.]com` mailbox and received by the mail server `srv7[.]swhc[.]ca`.
 
-  * Why - The sender claimed to have an interest in collaborating with inquiry[@]mydfir[.]com in adding their product for advertising within their video presentation.
+  * Why - The sender claimed to have an interest in collaborating with `inquiry[@]mydfir[.]com` in adding their product for advertising within their video presentation.
 
   * How - The sender contacted the recipient through email and requested a reply if interested. 
 
@@ -73,17 +73,17 @@ The email thanks the recipient for responding and provides information about a C
 
 **Who, What, When, Where, Why, How (Answer as much as possible)**
 
-    * Who - The message was received from `a01072207072[@]gmail[.]com`. The sender claims to be Anna Roberts, representing Shure Media.
+  * Who - The message was received from `a01072207072[@]gmail[.]com`. The sender claims to be Anna Roberts, representing Shure Media.
     
-    * What - They are interested in a Youtube Collaboration between the recipient and Shure Media.
+  * What - They are interested in a Youtube Collaboration between the recipient and Shure Media.
     
-    * When - The message was received on Tue, 26 May 2026 20:23:39 +0300.
+  * When - The message was received on Tue, 26 May 2026 20:23:39 +0300.
     
-    * Where - The email was sent to the `inquiry[@]mydfir[.]com` mailbox and received by the mail server `srv7[.]swhc[.]ca`.
+  * Where - The email was sent to the `inquiry[@]mydfir[.]com` mailbox and received by the mail server `srv7[.]swhc[.]ca`.
     
-    * Why - A message was received from Anna Roberts, representing Shure, about a Youtube Collaboration. The email content contained a two URLs for the recipient to visit the Shure website and obtain more information about the collaboration. They offered equipment,  such as a microphone of the recipient's choice and payment in exchange for promoting Shure products.
+  * Why - A message was received from Anna Roberts, representing Shure, about a Youtube Collaboration. The email content contained a two URLs for the recipient to visit the Shure website and obtain more information about the collaboration. They offered equipment,  such as a microphone of the recipient's choice and payment in exchange for promoting Shure products.
     
-    * How - The sender contacted the recipient through email.
+  * How - The sender contacted the recipient through email.
     
 **Recommendations:(What steps should be taken to reduce risk or stop the activity?)**
 - Verify the identity of the sender, Anna Roberts, and whether she is an employee of Shure Media. This can be done by visiting Shure's official website and obtaining its contact information.

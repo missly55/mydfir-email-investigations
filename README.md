@@ -2,6 +2,9 @@
 
 Hands-on security investigation exercises completed through MyDFIR training.
 
+**Investigation Date:** December 7, 2026
+## Part 1 – Original Email
+
 Email # 13: Email Security Investigation – YouTube Collaboration Email
 
 Report Template:
@@ -48,4 +51,4 @@ On Mon, 25 May 2026, an email was received it contains an offer about advertisin
 Based on the available evidence, I could not establish whether the Collaboration email was legitimate or malicious.
 
 
-**Part 2 — Follow-Up Email**
+## Part 2 – Follow-up Email

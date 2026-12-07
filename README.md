@@ -64,13 +64,11 @@ Report Template
 - URL 1: `hxxps://shor[.]by/shure`
 - URL 2: `hxxps://www[.]shure[.]com`
 
-  
 **Investigation Summary (What happened)**
 
 On May 26, 2026, a follow up email was received from Shure Media about a YouTube Collaboration offer. The email uses the same Gmail address as the first message, but the sender now identifies herself as Anna Roberts. In the previous message the sender identified himself as Andrew.
 
 The email thanks the recipient for responding and provides information about a Creator Dashboard using a shortened link to access the Dashboard and Shure website. It offers equipment and payment in exchange for promoting Shure products.
-
 
 **Who, What, When, Where, Why, How (Answer as much as possible)**
     * Who - The message was received from `a01072207072[@]gmail[.]com`. The sender claims to be Anna Roberts, representing Shure Media.

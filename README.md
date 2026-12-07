@@ -16,6 +16,7 @@ Report Template:
 - **Return-Path:** `a01072207072[@]gmail[.]com`
 - **Sending Mail Server IP:** `74[.]125[.]82[.]176`
 - **Sending Mail Server:** `mail-dy1-f176[.]google[.]com`
+- **Claimed sender name:** Andrew
 
 
 **Investigation Summary (What happened)** 

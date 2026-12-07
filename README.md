@@ -52,3 +52,39 @@ Based on the available evidence, I could not establish whether the Collaboration
 
 
 ## Part 2 – Follow-up Email
+
+Report Template
+
+**Findings (What did you find)**
+- Subject: RE: Collab for Your YT Channel dpuxb437
+- From: `a01072207072[@]gmail[.]com`
+- Date: Tue, 26 May 2026 20:23:39 +0300 UTC
+- To: `inquiry[@]mydfir[.]com`
+- Claimed sender name: Anna Roberts
+- URL 1: `hxxps://shor[.]by/shure`
+- URL 2: `hxxps://www[.]shure[.]com`
+
+  
+**Investigation Summary (What happened)**
+
+On May 26, 2026, a follow up email was received from Shure Media about a YouTube Collaboration offer. The email uses the same Gmail address as the first message, but the sender now identifies herself as Anna Roberts. In the previous message the sender identified himself as Andrew.
+
+The email thanks the recipient for responding and provides information about a Creator Dashboard using a shortened link to access the Dashboard and Shure website. It offers equipment and payment in exchange for promoting Shure products.
+
+
+* Who, What, When, Where, Why, How (Answer as much as possible)
+    * Who - The message was received from `a01072207072[@]gmail[.]com`. The sender claims to be Anna Roberts, representing Shure Media.
+    * What - They are interested in a Youtube Collaboration between the recipient and Shure Media.
+    * When - The message was received on Tue, 26 May 2026 20:23:39 +0300.
+    * Where - The email was sent to the `inquiry[@]mydfir[.]com` mailbox and received by the mail server `srv7[.]swhc[.]ca`.
+    * Why - A message was received from Anna Roberts, representing Shure, about a Youtube Collaboration. The email content contained a two URLs for the recipient to visit the Shure website and obtain more information about the collaboration. They offered equipment,  such as a microphone of the recipient's choice and payment in exchange for promoting Shure products.
+    * How - The sender contacted the recipient through email. 
+**Recommendations:** (What steps should be taken to reduce risk or stop the activity?)
+
+- Verify the identity of the sender, Anna Roberts, and whether she is an employee of Shure Media. This can be done by visiting Shure's official website and obtaining its contact information.
+- Investigate the two URLs, `hxxps://shor[.]by/shure` and `hxxps://www[.]shure[.]com`, to identify whether they contain any malicious content.
+
+
+
+
+

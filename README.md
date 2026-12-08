@@ -117,5 +117,5 @@ The email thanks the recipient for responding and provides information about a C
 
 **Result:**
 - From the analysis the URL does appear to be Shure's Official product site, but the shortened URL did not appear to lead to the Creator Dashboard as the message stated.
-- The results did not show that malicious indicators for the official Shure website.
+- The results did not show that malicious indicators for the official Shure website or the shortened URL but this still does not mean that the email is legimate. Further investigation is needed to verify the senders identity and whether Anna Roberts is an employee of Shure.
 

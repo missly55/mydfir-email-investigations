@@ -101,6 +101,7 @@ The email thanks the recipient for responding and provides information about a C
 
 ![Browserlol results for shortened URL](screenshots/02-browserlol-shortened-url.png)
 
+
 **Indicator Examined:** `hxxps://www[.]shure[.]com`
 
 ![URLScan results for Shure Official URL](screenshots/03-urlscan-shure-website.png)

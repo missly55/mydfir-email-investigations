@@ -91,7 +91,23 @@ The email thanks the recipient for responding and provides information about a C
 - Investigate the two URLs, `hxxps://shor[.]by/shure` and `hxxps://www[.]shure[.]com`, to identify whether they contain any malicious content.
 - Avoid opening the shortened link on your regular computer. If further investigation is needed, examine it in an isolated environment in case it leads to a malicious website.
 
+**Additional Analysis**
+
+**Tools Used:** URLScan.io and Browser.lol
+
+Indicator Examined: `hxxps://shor[.]by/shure`
+![URLScan results for shortened URL](screenshots/01-urlscan-shortened-url.png)
+
+![Browserlol results for shortened URL](screenshots/02-browserlol-shortened-url.png)
+
+Indicator Examined: `hxxps://www[.]shure[.]com`
+![URLScan results for Shure Official URL](screenshots/03-urlscan-shure-website.png)
+
+![Browserlol results for Shure Official URL](screenshots/04-browserlol-shure-website.png)
 
 
-
+**Result:**
+- From the analysis the URL does appear to be Shure's Official product site, but the shortened URL did not appear to lead to the Creator Dashboard as the message stated.
+- The results did not show that malicious indicators for the official Shure website.
+- 
 

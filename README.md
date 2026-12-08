@@ -95,12 +95,14 @@ The email thanks the recipient for responding and provides information about a C
 
 **Tools Used:** URLScan.io and Browser.lol
 
-Indicator Examined: `hxxps://shor[.]by/shure`
+**Indicator Examined:** `hxxps://shor[.]by/shure`
+
 ![URLScan results for shortened URL](screenshots/01-urlscan-shortened-url.png)
 
 ![Browserlol results for shortened URL](screenshots/02-browserlol-shortened-url.png)
 
-Indicator Examined: `hxxps://www[.]shure[.]com`
+**Indicator Examined:** `hxxps://www[.]shure[.]com`
+
 ![URLScan results for Shure Official URL](screenshots/03-urlscan-shure-website.png)
 
 ![Browserlol results for Shure Official URL](screenshots/04-browserlol-shure-website.png)
@@ -109,5 +111,4 @@ Indicator Examined: `hxxps://www[.]shure[.]com`
 **Result:**
 - From the analysis the URL does appear to be Shure's Official product site, but the shortened URL did not appear to lead to the Creator Dashboard as the message stated.
 - The results did not show that malicious indicators for the official Shure website.
-- 
 

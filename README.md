@@ -97,15 +97,21 @@ The email thanks the recipient for responding and provides information about a C
 
 **Indicator Examined:** `hxxps://shor[.]by/shure`
 
+1 - URLScan Results for the Shortened URL:
 ![Screenshot 1 – URLScan Results for the Shortened URL](screenshots/01-urlscan-shortened-url.png)
 
+
+2 - Browserlol Results for the Shortened URL:
 ![Browserlol results for shortened URL](screenshots/02-browserlol-shortened-url.png)
 
 
 **Indicator Examined:** `hxxps://www[.]shure[.]com`
 
+3 – URLScan Results for the Official Shure Website:
 ![URLScan results for Shure Official URL](screenshots/03-urlscan-shure-website.png)
 
+
+4 – Browserlol Results for the Official Shure Website:
 ![Browserlol results for Shure Official URL](screenshots/04-browserlol-shure-website.png)
 
 

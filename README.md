@@ -97,7 +97,7 @@ The email thanks the recipient for responding and provides information about a C
 
 **Indicator Examined:** `hxxps://shor[.]by/shure`
 
-![URLScan results for shortened URL](screenshots/01-urlscan-shortened-url.png)
+![Screenshot 1 – URLScan Results for the Shortened URL](screenshots/01-urlscan-shortened-url.png)
 
 ![Browserlol results for shortened URL](screenshots/02-browserlol-shortened-url.png)
 

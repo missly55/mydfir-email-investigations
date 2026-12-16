@@ -1,4 +1,4 @@
-# MyDFIR Security Investigations
+# Security Investigations
 
 Hands-on security investigation exercises completed through MyDFIR training.
 

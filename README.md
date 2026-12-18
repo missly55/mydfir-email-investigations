@@ -1,6 +1,6 @@
 # Security Investigations
 
-Hands-on security investigation exercises completed through MyDFIR training.
+Hands-on security investigation exercises completed through MyDFIR Forge training.
 
 **Investigation Date:** December 7, 2026
 ## Part 1 – Original Email

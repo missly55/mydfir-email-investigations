@@ -1,10 +1,12 @@
 # Security Investigations
 
-Hands-on security investigation exercises completed through MyDFIR Forge training.
-
 **Investigation Date:** December 7, 2026
 
- ## Email #13: YouTube Collaboration Email (Shure Media)
+ # Email #13: Shure Media YouTube Collaboration
+
+*Email investigation completed as part of my cybersecurity learning through MyDFIR Forge.*
+
+Reviewed the sender information, email headers, URLs, and domain reputation. Investigated inconsistencies between the displayed sender name and the actual email address, along with the link provided in the collaboration message.
 
 **Findings (What did you find)** 
 

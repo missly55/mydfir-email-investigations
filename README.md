@@ -3,9 +3,7 @@
 
  **Investigation Date:** December 7, 2026
 
-*Email investigation completed as part of my cybersecurity learning through MyDFIR Forge.*
-
-Reviewed the sender information, email headers, URLs, and domain reputation. Investigated inconsistencies between the displayed sender name and the actual email address, along with the link provided in the collaboration message.
+Reviewed the email headers, sender information, authentication results, URLs, and domain reputation. Also examined a follow-up email requesting participation through an additional link.
 
 **Findings (What did you find)** 
 

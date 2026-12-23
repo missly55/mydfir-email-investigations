@@ -1,8 +1,7 @@
-# Security Investigations
-
-**Investigation Date:** December 7, 2026
 
  # Email #13: Shure Media YouTube Collaboration
+
+ **Investigation Date:** December 7, 2026
 
 *Email investigation completed as part of my cybersecurity learning through MyDFIR Forge.*
 
